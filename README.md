@@ -1,13 +1,27 @@
 # Spendly — считай деньги умно 💰
 
-**Траты • Кредиты • Ипотека • 100+ функций**
+**Траты • Кредиты • Ипотека • 100+ функций** — 3 сайта и система уже в GitHub
+
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-live-brightgreen)](https://BlackCapone585.github.io/spendly/) [![Release](https://img.shields.io/github/v/release/BlackCapone585/spendly)](https://github.com/BlackCapone585/spendly/releases/tag/v3.0.0) [![main](https://img.shields.io/github/last-commit/BlackCapone585/spendly/main)](https://github.com/BlackCapone585/spendly)
 
 Современная веб-платформа для учета личных и семейных финансов. Включены **3 сайта в одном проекте**: ознакомительный лендинг, кабинет для счета и страница скачивания, плюс регистрация/авторизация.
 
-**Демо:** `npm run dev` → http://localhost:5173
+**🌐 Сайты в GitHub (ветка `gh-pages` уже собрана):**
+- **Live (после включения Pages):** https://BlackCapone585.github.io/spendly/ — ознакомительный
+- **Live:** https://BlackCapone585.github.io/spendly/app — сайт для счета (кабинет)
+- **Live:** https://BlackCapone585.github.io/spendly/download — сайт для скачивания
+> Включи Pages: **Settings → Pages → Branch: gh-pages / (root) → Save** (см. `DEPLOY.md`). Сборка уже в `gh-pages`, деплой займет 1-2 мин.
+
+**Локально:** `npm run dev` → http://localhost:5173
 - `/` — **Ознакомительный сайт** (лендинг: геро-блок, 100+ функций, калькулятор ипотеки, тарифы, FAQ)
 - `/app` — **Сайт для счета** (полноценный кабинет: баланс, транзакции, счета, бюджет, кредиты/ипотека, цели, аналитика, подписки, долги, календарь)
 - `/download` — **Сайт для скачивания** (PWA, iOS/Android, Windows/macOS/Linux, Telegram бот, расширения)
+
+**📦 Система в GitHub:**
+- `main` — исходники (PR #1 merged)
+- `arena/019fe781-spendly` — ветка разработки
+- `gh-pages` — собранные сайты (`GITHUB_ACTIONS=true npm run build` → `dist`)
+- `v3.0.0` — релиз https://github.com/BlackCapone585/spendly/releases/tag/v3.0.0
 
 ## ✨ 105 функций (реализовано в UI)
 
